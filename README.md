@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RhinoTenders Procurement Intelligence is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://rhinotenders.com/
+RhinoTenders Procurement Intelligence provides AI‑powered tender sourcing and e‑procurement solutions for public sector organisations in Algeria and beyond. Their platform translates tender documents into 11 languages, offers a searchable catalogue of over 17,500 public bodies, and enables automated sourcing, analytics and collaboration for suppliers and buyers.
+
+**Areas:** Company · Procurement · AI · Tender · Algeria
+
+## RhinoTenders Procurement Intelligence on APIs.io
+
+Everything profiled for RhinoTenders Procurement Intelligence is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rhinotenders-com/](https://apis.io/providers/rhinotenders-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [RhinoTenders Procurement Intelligence API](https://apis.io/apis/rhinotenders-com/rhinotenders-com-api/) — RhinoTenders Procurement Intelligence API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetOrganizationsResponse](https://apis.io/schemas/rhinotenders-com/rhinotenders-com-get-organizations-response/)
+- [GetStatusResponse](https://apis.io/schemas/rhinotenders-com/rhinotenders-com-get-status-response/)
+- [GetTendersIdResponse](https://apis.io/schemas/rhinotenders-com/rhinotenders-com-get-tenders-id-response/)
+- [GetTendersResponse](https://apis.io/schemas/rhinotenders-com/rhinotenders-com-get-tenders-response/)
+- [PostApiV1McpRequest](https://apis.io/schemas/rhinotenders-com/rhinotenders-com-post-api-v1-mcp-request/)
+- [PostApiV1SandboxMcpRequest](https://apis.io/schemas/rhinotenders-com/rhinotenders-com-post-api-v1-sandbox-mcp-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Rhinotenders Com Context](https://apis.io/jsonld/rhinotenders-com/rhinotenders-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RhinoTenders Procurement Intelligence API Rules](https://apis.io/rules/rhinotenders-com/rhinotenders-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RhinoTenders Procurement Intelligence Domain Security](https://apis.io/security/rhinotenders-com/rhinotenders-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RhinoTenders Procurement Intelligence Plans Pricing](https://apis.io/plans/rhinotenders-com/rhinotenders-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://rhinotenders.com/)
+- [Pricing](https://rhinotenders.com/pricing)
+- [Blog](https://rhinotenders.com/blog/)
+- [Terms of service](https://rhinotenders.com/terms)
+- [Privacy policy](https://rhinotenders.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 46.9** — developing · rubric 0.30.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 59.1 |
+
+**Agent readiness 38.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rhinotenders-com/](https://apis.io/providers/rhinotenders-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RhinoTenders Procurement Intelligence: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/rhinotenders-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
